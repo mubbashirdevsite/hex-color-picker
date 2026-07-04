@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HEX Color Picker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="container">
+
+    <h1>🎨 HEX Color Picker</h1>
+
+    <!-- Picker -->
+    <input type="color" id="colorPicker">
+
+    <!-- Preview -->
+    <div id="preview"></div>
+
+    <!-- Values -->
+    <div class="values">
+        <p>HEX: <span id="hex"></span></p>
+        <p>RGB: <span id="rgb"></span></p>
+        <p>HSL: <span id="hsl"></span></p>
+        <p>Contrast: <span id="contrast"></span></p>
+    </div>
+
+    <!-- Code -->
+    <pre id="cssCode"></pre>
+
+    <!-- Buttons -->
+    <div class="buttons">
+        <button id="copyHex">Copy HEX</button>
+        <button id="copyRGB">Copy RGB</button>
+        <button id="copyHSL">Copy HSL</button>
+        <button id="random">Random</button>
+        <button id="download">Download</button>
+        <button id="clear">Clear History</button>
+    </div>
+
+    <!-- History -->
+    <h2>History</h2>
+    <div id="history" class="grid"></div>
+
+</main>
+
+<div id="toast"></div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
